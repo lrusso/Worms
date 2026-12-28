@@ -4,11 +4,11 @@ Worms Clone game in JavaScript.
 
 ![alt screenshot](https://raw.githubusercontent.com/lrusso/Worms/main/Worms.png)
 
-## Web:
+## Website:
 
 https://lrusso.github.io/Worms/Worms.htm
 
-## Disclaimer
+## Disclaimer:
 
 The Worms resources (images, fonts, music and sounds) are provided for educational purposes ONLY. This demo is not affiliated with or endorsed by their respective copyright holders.
 
